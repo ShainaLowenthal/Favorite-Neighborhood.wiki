@@ -1,4 +1,8 @@
 KIPS BAY! 
+The total population of people living in Kips Bay Plaza is 50,742 people according to the
+2010 Census Data.		
+According to the census tract and New York City Population Density, the population density is about 150,000 people per acre. 			
+![](hc6)
 Top 311 Complaints:
 Noise - Residential                      801
 Noise                                    758
